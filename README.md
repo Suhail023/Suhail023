@@ -60,8 +60,6 @@ class BackendEngineer:
 ### ☁️ DevOps & Infra
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,nginx,linux,git&theme=dark&perline=8" />
 
-### 🧪 Testing & Tools
-<img src="https://skillicons.dev/icons?i=pytest,postman,swagger,vscode&theme=dark&perline=8" />
 
 </div>
 
